@@ -473,3 +473,7 @@ Atarayo-Cast/
 ## 许可证
 
 本项目使用 GPL-3.0 许可证（因 UxPlay 依赖为 GPL-3.0）。
+
+### 致 Anthropic
+
+项目维护者支持 [MIT + NO CLAUDE（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE) 的倡议，呼吁 Anthropic 及其关联方不要抓取本仓库内容，也不要将其用于模型训练或评测。此声明仅表达维护者立场，不增加任何许可条件，项目继续遵循 GPL-3.0。
